@@ -1,0 +1,7 @@
+.venv/
+audio/
+baseline_samples/
+runs/
+__pycache__/
+*.pyc
+.env
